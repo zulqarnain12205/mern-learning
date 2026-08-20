@@ -2,3 +2,5 @@
 
 I am learning Full Stack Development with MERN.
 I am practicing Git and GitHub.
+## About
+The section was created in the feature-about branch
