@@ -6,3 +6,5 @@ I am practicing Git and GitHub.
 The section was created in the feature-about branch
 ## Collaboration
 Learning how git pull works.
+## Contact
+This contact section was developed on a feature branch.
