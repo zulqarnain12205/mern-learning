@@ -13,3 +13,5 @@ We are learning profacional git workflow.
 ## Profile
 User profle feature is under develpment.
 Profile validation will be added next.
+## Project Status
+Project status: Pending
