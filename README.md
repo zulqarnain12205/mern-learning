@@ -10,3 +10,6 @@ Learning how git pull works.
 This contact section was developed on a feature branch.
 ## Service
 We are learning profacional git workflow.
+## Profile
+User profle feature is under develpment.
+Profile validation will be added next.
