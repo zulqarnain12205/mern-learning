@@ -12,3 +12,4 @@ This contact section was developed on a feature branch.
 We are learning profacional git workflow.
 ## Profile
 User profle feature is under develpment.
+Profile validation will be added next.
